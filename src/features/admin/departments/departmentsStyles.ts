@@ -1,0 +1,246 @@
+import { StyleSheet } from 'react-native';
+
+import { BODY, BP_BORDER, BP_PRIMARY, DEPT_ACCENT, HEADING, MUTED, PAGE_BG, tint } from '@/features/admin/departments/departmentShared';
+
+/** Styles of the Departments page and its list / detail panels. */
+export const styles = StyleSheet.create({
+  flex: { flex: 1 },
+  flexShrink: { flexShrink: 1 },
+  bold: { fontWeight: '700' },
+  page: {
+    backgroundColor: PAGE_BG,
+    borderRadius: 12,
+  },
+  header: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: 16,
+    marginBottom: 20,
+  },
+  headerTitle: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+  },
+  pageTitle: {
+    fontSize: 22,
+    fontWeight: '800',
+    color: HEADING,
+  },
+  totalChip: {
+    height: 24,
+    paddingHorizontal: 8,
+    borderRadius: 999,
+    justifyContent: 'center',
+    backgroundColor: tint(DEPT_ACCENT, '18'),
+  },
+  totalChipText: {
+    fontSize: 11,
+    fontWeight: '700',
+    color: DEPT_ACCENT,
+  },
+  headerActions: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    alignItems: 'center',
+    gap: 8,
+  },
+  headerActionsMobile: { width: '100%', flexWrap: 'nowrap', gap: 6 },
+  newButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+    minHeight: 40,
+    paddingHorizontal: 20,
+    borderRadius: 8,
+    backgroundColor: BP_PRIMARY,
+    boxShadow: '0px 3px 1px -2px rgba(0,0,0,0.2), 0px 2px 2px 0px rgba(0,0,0,0.14), 0px 1px 5px 0px rgba(0,0,0,0.12)',
+  },
+  newButtonCompact: { flexShrink: 0, gap: 4, minHeight: 36, paddingHorizontal: 12 },
+  newButtonPressed: {
+    backgroundColor: '#134d8a',
+  },
+  newButtonText: {
+    color: '#fff',
+    fontSize: 14,
+    fontWeight: '700',
+  },
+  paper: {
+    borderRadius: 12,
+    borderWidth: 1.5,
+    borderColor: BP_BORDER,
+    overflow: 'hidden',
+    backgroundColor: '#fff',
+    boxShadow: '0px 2px 12px rgba(10,22,40,0.03)',
+  },
+  emptyPaper: {
+    padding: 48,
+    alignItems: 'center',
+  },
+  emptyText: {
+    color: MUTED,
+    fontSize: 14,
+    textAlign: 'center',
+  },
+  searchWrap: {
+    padding: 12,
+    borderBottomWidth: 1,
+    borderBottomColor: BP_BORDER,
+  },
+  search: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+    minHeight: 44,
+    paddingHorizontal: 12,
+    borderWidth: 1,
+    borderColor: 'rgba(0,0,0,0.23)',
+    borderRadius: 8,
+    backgroundColor: '#f8fafc',
+  },
+  searchInput: {
+    flex: 1,
+    fontSize: 14,
+    paddingVertical: 8,
+    color: 'rgba(0,0,0,0.87)',
+  },
+  noMatch: {
+    color: MUTED,
+    fontSize: 13,
+    textAlign: 'center',
+    paddingVertical: 32,
+  },
+  listRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    paddingHorizontal: 16,
+    paddingVertical: 10,
+    minHeight: 56,
+    borderLeftWidth: 3,
+  },
+  listRowPressed: {
+    backgroundColor: '#f8fafc',
+  },
+  listIcon: {
+    width: 30,
+    height: 30,
+    borderRadius: 6,
+    backgroundColor: DEPT_ACCENT,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  listText: {
+    flex: 1,
+    minWidth: 0,
+  },
+  listNameRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 5,
+  },
+  listName: {
+    flexShrink: 1,
+    fontSize: 13.5,
+    fontWeight: '700',
+    color: HEADING,
+  },
+  listSub: {
+    fontSize: 11.5,
+    color: MUTED,
+  },
+  split: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    gap: 20,
+  },
+  sidebar: {
+    width: 300,
+  },
+  detailCol: {
+    flex: 1,
+    minWidth: 0,
+  },
+  detailHead: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    alignItems: 'flex-start',
+    justifyContent: 'space-between',
+    gap: 16,
+    marginBottom: 16,
+  },
+  detailTitleRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    flexShrink: 1,
+  },
+  backIcon: {
+    width: 32,
+    height: 32,
+    borderRadius: 16,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  backIconPressed: {
+    backgroundColor: 'rgba(0,0,0,0.04)',
+  },
+  detailIcon: {
+    width: 40,
+    height: 40,
+    borderRadius: 8,
+    backgroundColor: DEPT_ACCENT,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  detailNameRow: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    alignItems: 'center',
+    gap: 6,
+  },
+  detailName: {
+    fontSize: 17,
+    fontWeight: '800',
+    color: HEADING,
+  },
+  detailSub: {
+    fontSize: 12.5,
+    color: MUTED,
+  },
+  detailActions: {
+    flexDirection: 'row',
+    gap: 8,
+  },
+  chipRow: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: 8,
+    marginBottom: 20,
+  },
+  reportsChip: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    height: 24,
+    paddingHorizontal: 8,
+    borderRadius: 12,
+    backgroundColor: '#dcfce7',
+  },
+  reportsChipText: {
+    fontSize: 11.5,
+    color: '#15803d',
+  },
+  divider: {
+    height: 1,
+    backgroundColor: 'rgba(0,0,0,0.12)',
+    marginBottom: 16,
+  },
+  detailBody: {
+    fontSize: 13,
+    color: BODY,
+    lineHeight: 21,
+  },
+});
